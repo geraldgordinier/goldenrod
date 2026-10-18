@@ -7,6 +7,9 @@ index.html           the page
 goldenrod.html   the app itself (what the Download button hands out)
 shots/               screenshots used on the page (+ og.jpg for link previews)
 favicon.svg, icons/  the tab icon in a few sizes
+manifest.webmanifest, sw.js
+                     let phones "Add to Home Screen" and use Goldenrod offline when it's
+                     opened from the website (they do nothing for the downloaded file)
 
 Before you publish
 ------------------
@@ -23,7 +26,8 @@ To replace a screenshot, drop a new image over the file in shots/ with the same
 name (hero.webp, two-up.webp, comment.webp, thread.webp, read.webp, log.webp).
 Any size works; 2200px wide looks sharp on Retina screens.
 
-To ship a new version of the app, replace goldenrod.html. The Download
+To ship a new version of the app, replace goldenrod.html. If phones should pick the
+new version up right away, also bump the CACHE name in sw.js (goldenrod-v1 → v2). The Download
 button always serves whatever file is there.
 
 Hosting (free)
